@@ -1,0 +1,20 @@
+{
+  "name": "name-dropping",
+  "version": "1.0.0",
+  "description": "A tree whose shadow spells your name, at one minute of the day",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test test/test.js",
+    "read": "node test/read.js"
+  },
+  "devDependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "tesseract.js": "^7.0.0",
+    "three": "^0.188.0"
+  }
+}

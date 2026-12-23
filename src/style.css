@@ -1,0 +1,49 @@
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#fbdcae}
+body{font:400 17px/1.35 Rokkitt,Rockwell,serif;color:#f4efe0;-webkit-text-size-adjust:100%}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+/* the engraved plate that botanical gardens stake next to a tree */
+#plate{position:fixed;left:24px;top:24px;width:292px;max-height:calc(100dvh - 150px);overflow:auto;padding:20px 24px 18px;background:#22302b;border-radius:10px;box-shadow:0 0 0 1px #0e1613,inset 0 0 0 2px #22302b,inset 0 0 0 3px #7d8a7c,0 14px 30px #1d1a3040}
+h1{font:inherit;color:#b9c4b1}
+.name span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.name input{width:100%;font:700 40px/1.1 Rokkitt,"Noto Sans Arabic",serif;color:#fff;background:none;border:0;border-bottom:2px solid #7d8a7c;padding:2px 0;border-radius:0;outline:0}
+.name input:focus{border-color:#ffcf70}
+#latin{font-style:italic;color:#cfd6c4;margin-top:6px}
+#promise{margin:10px 0 12px;font-size:19px;line-height:1.25}
+#promise b{color:#ffcf70}
+#promise small{display:block;margin-top:6px;font-size:16px;color:#cfd6c4}
+details{border-top:1px solid #4a5a52;padding:9px 0 12px}
+summary{cursor:pointer;color:#e4e6d6}
+details>*:not(summary){margin-top:12px}
+label,legend{display:block;color:#cfd6c4;padding:0}
+fieldset{border:0;padding:0;min-width:0}
+select,input[type=date]{display:block;width:100%;height:40px;margin-top:3px;font:inherit;color:#22302b;background:#f4efe0;border:0;border-radius:5px;padding:0 9px}
+#kinds div{display:flex;gap:9px;margin-top:5px}
+#kinds label{position:relative;width:40px;height:40px}
+#kinds input{appearance:none;width:40px;height:40px;border-radius:50%;background:var(--c);cursor:pointer;margin:0}
+#kinds input:checked{box-shadow:0 0 0 3px #22302b,0 0 0 5px #ffcf70}
+.pair{display:flex;flex-wrap:wrap;gap:4px 16px}.pair legend{float:left;width:100%}
+.pair label,.check{display:flex;gap:7px;align-items:center;min-height:32px;cursor:pointer;color:#f4efe0}
+input[type=radio],input[type=checkbox]{accent-color:#ffcf70;width:18px;height:18px;flex:none}
+button{font:700 17px/1 Rokkitt,serif;height:42px;padding:2px 14px 0;border:0;border-radius:6px;cursor:pointer;color:#f4efe0;background:#43544b;white-space:nowrap}
+button:hover{background:#536a5e}
+:focus-visible{outline:3px solid #ffcf70;outline-offset:2px}
+.row{display:flex;gap:8px}.row button{flex:1;padding-inline:6px}
+#clock{position:fixed;left:24px;right:24px;bottom:22px;display:flex;align-items:center;gap:18px;padding:10px 18px 10px 10px;border-radius:10px;background:#22302b}
+#play{background:#ffcf70;color:#22302b;min-width:126px}#play:hover{background:#ffdc95}
+#now{font-size:24px;font-weight:700;width:104px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.track{position:relative;flex:1;height:42px}
+#time{appearance:none;width:100%;height:42px;background:none;margin:0;cursor:pointer;position:relative}
+#time::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#c77b72,#ffd48c 14%,#bfe0ee 40%,#bfe0ee 60%,#ffd48c 86%,#c77b72)}
+#time::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#c77b72,#ffd48c 14%,#bfe0ee 40%,#bfe0ee 60%,#ffd48c 86%,#c77b72)}
+#time::-webkit-slider-thumb{appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#ffcf70;border:3px solid #22302b;box-shadow:0 0 0 2px #ffcf70}
+#time::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#ffcf70;border:3px solid #22302b;box-shadow:0 0 0 2px #ffcf70}
+#mark{position:absolute;top:5px;width:3px;height:32px;margin-left:-1.5px;border-radius:2px;background:#f4efe0}
+@media (max-width:760px){
+  #plate{left:10px;right:10px;top:10px;width:auto;padding:12px 18px;max-height:62dvh}
+  h1{font-size:16px}.name input{font-size:32px}#latin{display:none}#promise{font-size:18px;margin:8px 0 9px}#promise small{font-size:16px;margin-top:3px}
+  details{padding:7px 0 9px}
+  #clock{left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));flex-wrap:wrap;gap:0 14px;padding:10px 14px 4px 10px}
+  #now{margin-left:auto}.track{flex:1 0 100%}
+}
